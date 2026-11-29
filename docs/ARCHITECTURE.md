@@ -402,3 +402,33 @@ forward하는 동안(수십 분 단위) 다른 rank가 `dist.barrier()`에서 �
 
 평가 결과는 같은 규칙(`runs/<eval_tag>/` + `_latest` + `_complete`)을 그대로 따르며,
 기본 위치는 `--out_dir` 미지정 시 `<ckpt>/eval/`이다.
+
+## 구현 구조와 검증 경로
+
+TADS — Trajectory-Anchored Data Selection
+
+
+### 실행과 구성
+
+`pyproject.toml`, `baselines/__init__.py`, `scripts/auto_eval_7b_fullft.sh`, `scripts/download_alpagasus.sh`, `scripts/download_evol_instruct.sh`, `scripts/download_humaneval.sh`, `scripts/download_lima.sh`, `scripts/download_mbpp.sh`
+
+### 소스 배치
+
+추적 파일이 있는 주요 경로는 `configs/`, `tads/`, `baselines/`, `scripts/`, `docs/`입니다.
+
+### 변경 검증
+
+관련 검사는 `tests/test_broadcast_selection.py`, `tests/test_data.py`, `tests/test_evals_registry.py`, `tests/test_reward.py`, `tests/test_scorer.py`, `tests/test_utils.py`에서 확인할 수 있습니다.
+
+### 적용 문서
+
+- `docs/ARCHITECTURE.md` (404행)
+
+### 테스트로 고정한 동작
+
+- test_broadcast_selection_uses_rank0_scores (`tests/test_broadcast_selection.py`)
+- test_all_gather_concat_stitches_shards (`tests/test_broadcast_selection.py`)
+- test_tokenize_alpaca_masking (`tests/test_data.py`)
+- test_alpaca_default_prompt_response_split (`tests/test_data.py`)
+
+검토 기준 커밋은 `650bd0aced1870270925e85b352e4a624670bd3b`입니다.
