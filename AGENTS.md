@@ -42,3 +42,22 @@ python3 -m pytest -q tests/test_evals_registry.py
 2. 커밋하고 push한 뒤 `git ls-remote origin HEAD`가 내 커밋과 같은지 확인했다.
 3. 보고에 바뀐 점, 실행한 명령과 결과, 하지 못한 확인을 적었다.
 <!-- repo-navigation:end -->
+
+<!-- local-model:begin -->
+## 로컬 모델에 맡겨 볼 일
+
+새 PC에서 Muse Glimmer 30B나 Qwen4-35B-A3B 같은 로컬 모델로 작업할 때 이 목록에서 고른다. 두 모델은 글과 이미지를 읽고 글만 쓴다. 이 저장소에서 돌려 본 기록은 아직 없으니(2026-12-29) 한 번에 한 가지만 맡기고, 위 규칙과 검사로 결과를 확인한다.
+
+- `tads/core/scorer.py`의 `select_top_b`에 점수가 모두 같은 입력·뽑을 수가 후보보다 많은 입력 시험을 `tests/test_scorer.py`에 추가
+- `tads/data/sft_prompts.py`의 `tokenize_alpaca`에서 빈 출력·긴 지시문 처리 버그 찾기와 `tests/test_data.py` 보강
+- `tads/core/trajectory_anchor.py`의 계산과 `docs/CODE.md` 설명을 대조해 다른 곳 정리
+- `baselines/data_agent/agent.py`의 `_compute_gae`에 짧은 보상 열을 손으로 계산한 값과 비교하는 시험 추가
+- `scripts/make_table.sh`의 평균 칸이 결과가 빠진 벤치마크를 빼고 계산하는 점을 확인하고 표에 계산에 쓴 개수 표시
+- 뽑힌 학습 예제 표본을 주제·지시 종류별로 분류하고 겹치는 예제 표시
+
+로컬 모델만으로 안 되는 일:
+
+- GPU에서 도는 7B 학습과 벤치마크 평가
+- 평가 자료 내려받기
+- 비교 방법 원 논문과 구현의 일치 확인, 결과 해석
+<!-- local-model:end -->
