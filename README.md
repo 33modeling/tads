@@ -2,6 +2,21 @@
 
 > **Coding agents** · Read [AGENTS.md](./AGENTS.md) before making changes. Check for more specific guidance in the directories you will edit. If your tool skips project instructions, start with `Read AGENTS.md at the repository root and any applicable subdirectory guides before editing.`
 
+A research framework for selecting instruction-tuning data. At every epoch TADS scores the candidate pool and trains on the highest-scoring examples. The repository also contains six baselines (NAIT, Data Agent, SelectIT, Q2Q/Cherry-LLM, LIMA, AlpaGasus) and evaluators for MMLU, MMLU-Pro, GSM8K, SVAMP, HumanEval, MBPP, TyDiQA, XQuAD and BBH.
+
+## Quick start
+
+Python 3.10 or later and a CUDA GPU are required.
+
+```bash
+pip install -e .
+source scripts/setup_env.sh      # set model and data paths before sourcing
+CUDA_VISIBLE_DEVICES=0 python -m tads.train \
+    --config configs/experiments/main_05b/qwen25/tads_10.yaml
+```
+
+See [docs/USAGE.md](docs/USAGE.md) for paths, data preparation, evaluation and troubleshooting, and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design (both in Korean).
+
 <!-- code-structure:begin -->
 ## Code structure
 
