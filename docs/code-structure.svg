@@ -1,110 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 982" width="940" height="982" role="img" aria-labelledby="title description">
-<title id="title">tads · Code structure</title>
-<desc id="description">tads/train.py · baselines/q2q/train.py · baselines/lima/train.py · main</desc>
-<rect width="940" height="982" rx="12" fill="#f5f8fa"/>
-<path d="M24 69H916" stroke="#b8cbd4"/>
-<text x="25" y="42" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#0f2e41">tads</text>
-<text x="915" y="41" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="500" text-anchor="end" fill="#3c5869">Git  /  5d96e5e5d2</text>
-<rect x="24" y="150" width="342" height="56" rx="7" fill="#152f45" stroke="#152f45"/>
-<text x="38" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
-<text x="38" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">tads/</text>
-<text x="354" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">PY</text>
-<path d="M366 178 H397 M397 112 V244" stroke="#386581" stroke-width="2" fill="none"/>
-<circle cx="397" cy="178" r="3.5" fill="#386581"/>
-<path d="M397 112H516" stroke="#386581" stroke-width="1.8"/><path d="M514 107l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="103" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="84" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="107" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">alpaca.py</text>
-<text x="540" y="129" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/data/</text>
-<text x="904" y="108" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 178H516" stroke="#386581" stroke-width="1.8"/><path d="M514 173l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="169" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="150" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">loader.py</text>
-<text x="540" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/modeling/</text>
-<text x="904" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 244H516" stroke="#386581" stroke-width="1.8"/><path d="M514 239l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="235" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="216" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="239" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">selection.py</text>
-<text x="540" y="261" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/pipelines/</text>
-<text x="904" y="240" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M24 286H916" stroke="#cedae0" stroke-dasharray="3 5"/>
-<rect x="24" y="366" width="342" height="56" rx="7" fill="#152f45" stroke="#152f45"/>
-<text x="38" y="389" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
-<text x="38" y="411" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">baselines/q2q/</text>
-<text x="354" y="390" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">PY</text>
-<path d="M366 394 H397 M397 328 V460" stroke="#386581" stroke-width="2" fill="none"/>
-<circle cx="397" cy="394" r="3.5" fill="#386581"/>
-<path d="M397 328H516" stroke="#386581" stroke-width="1.8"/><path d="M514 323l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="319" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="300" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="323" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">data_io.py</text>
-<text x="540" y="345" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/core/</text>
-<text x="904" y="324" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 394H516" stroke="#386581" stroke-width="1.8"/><path d="M514 389l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="385" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="366" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="389" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">schedulers.py</text>
-<text x="540" y="411" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/core/</text>
-<text x="904" y="390" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 460H516" stroke="#386581" stroke-width="1.8"/><path d="M514 455l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="451" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="432" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="455" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">sft.py</text>
-<text x="540" y="477" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/pipelines/</text>
-<text x="904" y="456" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M24 502H916" stroke="#cedae0" stroke-dasharray="3 5"/>
-<rect x="24" y="582" width="342" height="56" rx="7" fill="#152f45" stroke="#152f45"/>
-<text x="38" y="605" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
-<text x="38" y="627" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">baselines/lima/</text>
-<text x="354" y="606" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">PY</text>
-<path d="M366 610 H397 M397 544 V676" stroke="#386581" stroke-width="2" fill="none"/>
-<circle cx="397" cy="610" r="3.5" fill="#386581"/>
-<path d="M397 544H516" stroke="#386581" stroke-width="1.8"/><path d="M514 539l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="535" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="516" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="539" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">timing.py</text>
-<text x="540" y="561" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/core/</text>
-<text x="904" y="540" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 610H516" stroke="#386581" stroke-width="1.8"/><path d="M514 605l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="601" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="582" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="605" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">loader.py</text>
-<text x="540" y="627" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/modeling/</text>
-<text x="904" y="606" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M397 676H516" stroke="#386581" stroke-width="1.8"/><path d="M514 671l10 5-10 5Z" fill="#386581"/>
-<text x="457" y="667" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#386581">imports</text>
-<rect x="526" y="648" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="671" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">data.py</text>
-<text x="540" y="693" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">baselines/lima/</text>
-<text x="904" y="672" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">PY</text>
-<path d="M24 718H916" stroke="#cedae0" stroke-dasharray="3 5"/>
-<rect x="24" y="798" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
-<text x="38" y="821" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">main()</text>
-<text x="38" y="843" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">tads/train.py</text>
-<text x="354" y="822" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
-<path d="M366 826 H397 M397 760 V892" stroke="#0b7774" stroke-width="2" fill="none"/>
-<circle cx="397" cy="826" r="3.5" fill="#0b7774"/>
-<path d="M397 760H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 755l10 5-10 5Z" fill="#0b7774"/>
-<text x="457" y="751" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
-<rect x="526" y="732" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="755" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">parse_args()</text>
-<text x="540" y="777" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/train.py</text>
-<text x="904" y="756" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
-<path d="M397 826H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 821l10 5-10 5Z" fill="#0b7774"/>
-<text x="457" y="817" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
-<rect x="526" y="798" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="821" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">_apply_overrides()</text>
-<text x="540" y="843" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/train.py</text>
-<text x="904" y="822" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
-<path d="M397 892H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 887l10 5-10 5Z" fill="#0b7774"/>
-<text x="457" y="883" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
-<rect x="526" y="864" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
-<text x="540" y="887" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">_setup_ddp()</text>
-<text x="540" y="909" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">tads/train.py</text>
-<text x="904" y="888" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
-<path d="M24 934H916" stroke="#b8cbd4"/>
-<text x="24" y="963" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#3e5968">Selected paths  ·  Each arrow names the relationship it shows.</text>
-<text x="915" y="963" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="500" text-anchor="end" fill="#3e5968">33modeling</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1004" viewBox="0 0 960 1004" role="img" aria-labelledby="title desc">
+<title id="title">tads · Shared dependencies</title>
+<desc id="desc">train.py imports · L126 → alpaca.py | train.py imports · L127 → loader.py | train.py imports · L128 → selection.py | train.py imports · L48 → data_io.py | train.py imports · L49 → schedulers.py | train.py imports · L61 → sft.py | train.py imports · L55 → timing.py | train.py imports · L63 → loader.py | train.py imports · L66 → data.py | main() calls · L282 → parse_args() | main() calls · L284 → _apply_overrides() | main() calls · L286 → _setup_ddp()</desc>
+<rect width="960" height="1004" fill="#f7fafc"/>
+<text x="25" y="104" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#112b41">Shared module</text>
+<text x="934" y="104" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="400" text-anchor="end" fill="#435d70">tads/train.py   /   baselines/lima/train.py</text>
+<g><title>tads/train.py</title>
+<rect x="24" y="257" width="446" height="71" rx="10" fill="#93400f" stroke="#93400f"/>
+<text x="39" y="285" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
+<text x="39" y="309" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#f4f8ff">Training  ·  tads</text>
+</g>
+<path d="M37 328V388H53" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M49 383l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/data/alpaca.py</title>
+<rect x="58" y="343" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="58" y="353" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="73" y="365" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L126</text>
+<text x="457" y="365" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="73" y="393" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">alpaca.py</text>
+<text x="73" y="417" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">verify_response_marker  ·  tads/data</text>
+</g>
+<path d="M37 388V489H53" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M49 484l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/pipelines/selection.py</title>
+<rect x="58" y="444" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="58" y="454" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="73" y="466" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L128</text>
+<text x="457" y="466" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="73" y="494" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">selection.py</text>
+<text x="73" y="518" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">select_indices  ·  tads/pipelines</text>
+</g>
+<g><title>baselines/lima/train.py</title>
+<rect x="490" y="257" width="446" height="71" rx="10" fill="#93400f" stroke="#93400f"/>
+<text x="505" y="285" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
+<text x="505" y="309" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#f4f8ff">Training  ·  baselines/lima</text>
+</g>
+<path d="M503 328V388H519" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M515 383l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/core/timing.py</title>
+<rect x="524" y="343" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="524" y="353" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="539" y="365" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L55</text>
+<text x="923" y="365" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="539" y="393" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">timing.py</text>
+<text x="539" y="417" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">phase  ·  tads/core</text>
+</g>
+<path d="M503 388V489H519" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M515 484l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>baselines/lima/data.py</title>
+<rect x="524" y="444" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="524" y="454" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="539" y="466" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L66</text>
+<text x="923" y="466" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="539" y="494" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">data.py</text>
+<text x="539" y="518" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">Data  ·  baselines/lima</text>
+</g>
+<g><title>tads/modeling/loader.py</title>
+<rect x="24" y="120" width="912" height="71" rx="10" fill="#93400f" stroke="#93400f"/>
+<text x="39" y="148" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">loader.py</text>
+<text x="39" y="172" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#f4f8ff">load_tokenizer  ·  tads/modeling</text>
+</g>
+<path d="M247 257V198" fill="none" stroke="#435d70" stroke-width="2" stroke-linejoin="round"/>
+<path d="M242 201l5-8 5 8Z" fill="#435d70" stroke="#435d70" stroke-width="1" stroke-linejoin="round"/>
+<rect x="150" y="212" width="194" height="26" rx="0" fill="#f7fafc" stroke="none"/>
+<text x="247" y="231" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#435d70">imports · L127</text>
+<path d="M713 257V198" fill="none" stroke="#435d70" stroke-width="2" stroke-linejoin="round"/>
+<path d="M708 201l5-8 5 8Z" fill="#435d70" stroke="#435d70" stroke-width="1" stroke-linejoin="round"/>
+<rect x="616" y="212" width="194" height="26" rx="0" fill="#f7fafc" stroke="none"/>
+<text x="713" y="231" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#435d70">imports · L63</text>
+<path d="M24 546H936" fill="none" stroke="#c7d6e0" stroke-width="1" stroke-linejoin="round"/>
+<text x="25" y="576" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#112b41">Components</text>
+<text x="934" y="576" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="400" text-anchor="end" fill="#435d70">baselines/q2q/train.py   /   tads/train.py</text>
+<g><title>baselines/q2q/train.py</title>
+<rect x="24" y="592" width="446" height="71" rx="10" fill="#93400f" stroke="#93400f"/>
+<text x="39" y="620" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">train.py</text>
+<text x="39" y="644" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#f4f8ff">Training  ·  baselines/q2q</text>
+</g>
+<path d="M37 663V723H53" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M49 718l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/core/data_io.py</title>
+<rect x="58" y="678" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="58" y="688" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="73" y="700" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L48</text>
+<text x="457" y="700" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="73" y="728" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">data_io.py</text>
+<text x="73" y="752" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">read_records  ·  tads/core</text>
+</g>
+<path d="M37 723V824H53" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M49 819l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/core/schedulers.py</title>
+<rect x="58" y="779" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="58" y="789" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="73" y="801" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L49</text>
+<text x="457" y="801" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="73" y="829" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">schedulers.py</text>
+<text x="73" y="853" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">lr_lambda  ·  tads/core</text>
+</g>
+<path d="M37 824V925H53" fill="none" stroke="#93400f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M49 920l7 5-7 5Z" fill="#93400f" stroke="#93400f" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/pipelines/sft.py</title>
+<rect x="58" y="880" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="58" y="890" width="4" height="70" rx="2" fill="#93400f" stroke="none"/>
+<text x="73" y="902" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#93400f">imports · L61</text>
+<text x="457" y="902" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">PY</text>
+<text x="73" y="930" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">sft.py</text>
+<text x="73" y="954" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">make_dataloader  ·  tads/pipelines</text>
+</g>
+<g><title>tads/train.py · main</title>
+<rect x="490" y="592" width="446" height="71" rx="10" fill="#63449b" stroke="#63449b"/>
+<text x="505" y="620" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">main()</text>
+<text x="505" y="644" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#f4f8ff">tads/train.py:251</text>
+</g>
+<path d="M503 663V723H519" fill="none" stroke="#63449b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M515 718l7 5-7 5Z" fill="#63449b" stroke="#63449b" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/train.py · parse_args</title>
+<rect x="524" y="678" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="524" y="688" width="4" height="70" rx="2" fill="#63449b" stroke="none"/>
+<text x="539" y="700" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#63449b">calls · L282</text>
+<text x="923" y="700" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">FN</text>
+<text x="539" y="728" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">parse_args()</text>
+<text x="539" y="752" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">tads/train.py:143</text>
+</g>
+<path d="M503 723V824H519" fill="none" stroke="#63449b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M515 819l7 5-7 5Z" fill="#63449b" stroke="#63449b" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/train.py · _apply_overrides</title>
+<rect x="524" y="779" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="524" y="789" width="4" height="70" rx="2" fill="#63449b" stroke="none"/>
+<text x="539" y="801" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#63449b">calls · L284</text>
+<text x="923" y="801" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">FN</text>
+<text x="539" y="829" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">_apply_overrides()</text>
+<text x="539" y="853" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">tads/train.py:181</text>
+</g>
+<path d="M503 824V925H519" fill="none" stroke="#63449b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M515 920l7 5-7 5Z" fill="#63449b" stroke="#63449b" stroke-width="1" stroke-linejoin="round"/>
+<g><title>tads/train.py · _setup_ddp</title>
+<rect x="524" y="880" width="412" height="90" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="524" y="890" width="4" height="70" rx="2" fill="#63449b" stroke="none"/>
+<text x="539" y="902" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#63449b">calls · L286</text>
+<text x="923" y="902" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#435d70">FN</text>
+<text x="539" y="930" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">_setup_ddp()</text>
+<text x="539" y="954" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">tads/train.py:230</text>
+</g>
+<rect x="0" y="0" width="960" height="67" rx="0" fill="#112b41" stroke="none"/>
+<rect x="23" y="19" width="5" height="29" rx="2" fill="#4bd6c7" stroke="none"/>
+<text x="42" y="42" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#ffffff">tads</text>
+<text x="935" y="41" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#ddf7f4">Shared dependencies</text>
+<path d="M24 989H936" fill="none" stroke="#c7d6e0" stroke-width="1" stroke-linejoin="round"/>
 </svg>
